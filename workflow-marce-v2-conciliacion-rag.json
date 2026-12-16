@@ -1,0 +1,1311 @@
+{
+  "name": "My workflow 5 Marce",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -608,
+        0
+      ],
+      "id": "0e3f8b90-218a-4191-83e7-3f1ce2675ebf",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "79a92509-4267-4552-83c5-634e8225f274",
+              "name": "text",
+              "value": "MANUAL DE POLÍTICAS DE COBRO DIGITAL Y SEGURIDAD ANTI-FRAUDE - PERÚ (MONEDA: SOLES S/) 1. CANALES Y MEDIOS DE PAGO DIGITALES AUTORIZADOS Todas las operaciones y precios se manejan exclusivamente en Soles peruanos (S/). Solo aceptamos pagos digitales verificables mediante notificación oficial bancaria o de billetera virtual: • Billeteras Virtuales: Yape, Plin, Bim, Izipay (izipayYA) y Ligo al número oficial 999-888-777 (Titular: Mariela D. Cerna Peralta). • Bancos Autorizados (Transferencias en Soles S/): \t• BCP: Cuenta Ahorros 191-12345678-0-99 / CCI 002-191-001234567899-01. \t• BBVA: Cuenta Independencia 0011-0123-0200123456 / CCI 011-123-000200123456-12. \t• Interbank (IBK): Cuenta Simple 200-3001234567 / CCI 003-200-013001234567-30. \t• Scotiabank: Cuenta Free 000-1234567 / CCI 009-123-000001234567-89. \t• Banco de la Nación: Cuenta Ahorros 04-001-123456 / CCI 018-001-004001123456-01 (sujeto a regla de comisiones interbancarias a cargo del cliente). • Restricción de Moneda y Canal: No aceptamos pagos en Dólares (USD), efectivo ni medios de pago no listados aquí. 2. PROTOCOLO DE VALIDACIÓN POR CRUCE DE OPERACIÓN (REGLAS ANTI-FRAUDE) • Regla Cero (Cruce Obligatorio): Ningún pedido se aprueba ni pasa a despacho únicamente con una captura de pantalla (print) enviada por el cliente. Todo comprobante debe cruzarse y coincidir con el registro oficial de abono recibido en la cuenta en Soles del titular. • Regla de Abono Neto y Comisiones Bancarias: El cliente debe cubrir el 100% de cualquier comisión bancaria (incluyendo comisiones por transferencias desde Banco de la Nación, transferencias interbancarias o comisiones interplaza desde provincias). Para aprobar un pedido, el monto NETO acreditado en nuestra cuenta debe ser exactamente igual al precio del producto. Si llega un monto menor por descuento de comisiones (por ejemplo, si el producto cuesta S/ 20.00 y solo ingresan S/ 17.00), el pedido queda en estado \"Pago Incompleto\", NO se despacha y se solicita al cliente abonar la diferencia exacta faltante. • Regla de Validación Estricta (Montos desde S/ 20.00 a más): Para cualquier abono igual o mayor a S/ 20.00, es obligatorio validar que el número o código de operación, el monto exacto en Soles, la entidad financiera y la fecha/hora de la captura coincidan al 100% con la notificación oficial del banco o billetera. • Regla de Montos Menores (Menos de S/ 20.00): Para montos menores a S/ 20.00 también se exige verificar que exista el abono real en el sistema antes de confirmar la venta; nunca se valida solo con la imagen del cliente. • Protocolo ante Discrepancia o Comprobante Inexistente (Alerta Roja): Si el cliente envía un print de Yape, Plin, Bim, Izipay, Ligo o transferencia bancaria, pero el código de operación no existe en los registros de abono o los datos no coinciden: \t1. NO confirmar el pago ni autorizar el despacho. \t2. Responder al cliente con firmeza y amabilidad que la operación aún no figura acreditada en el sistema y que pasará a auditoría manual. \t3. Escalar el caso inmediatamente a un asesor humano para revisión de seguridad. 3. POLÍTICAS DE ENVÍO Y ATENCIÓN AL CLIENTE • Horario de atención y despachos: lunes a sábado de 9:00 a.m. a 6:00 p.m. • Tiempos de entrega: Lima Metropolitana (24 a 48 horas hábiles) y Provincias vía Shalom u Olva Courier (2 a 4 días hábiles). • Cambios y devoluciones: Se aceptan dentro de los primeros 7 días calendario posteriores a la entrega, siempre que el producto conserve su empaque original sin uso. • Recepción por Terceros (Entrega Segura con QR): Sí puede recibir el pedido otra persona en el domicilio registrado, siempre y cuando el titular comparta previamente con esa persona el código QR de entrega generado al momento de la compra. El repartidor escaneará el QR para validar la entrega; una vez escaneado y entregado el paquete, el pedido queda bajo total responsabilidad del cliente titular.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -288,
+        0
+      ],
+      "id": "fc400af0-4c4d-4374-ba6e-5f7190f9f858",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "content": "## Disparador inicial\n",
+        "height": 336
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -672,
+        -128
+      ],
+      "typeVersion": 1,
+      "id": "824249b9-dc05-47ad-91f5-a7e07ea3baa8",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "## Manual\nSe añade el manual",
+        "height": 336,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -352,
+        -128
+      ],
+      "typeVersion": 1,
+      "id": "2e642ad6-5f17-43de-9a73-996656b48e2c",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "memoryKey": {
+          "__rl": true,
+          "value": "Politicas_tienda",
+          "mode": "list"
+        },
+        "clearStore": true
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "typeVersion": 1.4,
+      "position": [
+        112,
+        0
+      ],
+      "id": "aaaa57a6-bdae-4314-8155-e8d170b10943",
+      "name": "Politicas_tienda"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        32,
+        224
+      ],
+      "id": "fbe8d34c-abf6-4dc1-8090-9a1f8a690713",
+      "name": "Embeddings Google Gemini",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "bqnRLzhmPiu6Q3Zf",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        288,
+        224
+      ],
+      "id": "c1b7a0b3-d4d2-459c-800e-cd1b901a1253",
+      "name": "Default Data Loader"
+    },
+    {
+      "parameters": {
+        "content": "## Buscador\nPreparación para búsquedas",
+        "height": 656,
+        "width": 432,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -16,
+        -128
+      ],
+      "typeVersion": 1,
+      "id": "e033688f-8827-4f75-b63e-b6a67aa4336b",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\nEl texto, políticas_tienda pasan a ser vectores entendibles por la IA, para dar respuesta más significativas y no solo por palabra.",
+        "height": 320,
+        "color": "#FFD08F"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -48,
+        176
+      ],
+      "typeVersion": 1,
+      "id": "81f4048e-ec0c-45e5-b231-8db9af95ddc1",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\nDivide politicas_tienda, en fragmentos màs pequeños para que el sistema los procese màs facilmente",
+        "height": 320,
+        "color": "#FFD08F"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        208,
+        176
+      ],
+      "typeVersion": 1,
+      "id": "7e533f90-00c6-4b48-ad7d-f2ea8383f60f",
+      "name": "Sticky Note5"
+    },
+    {
+      "parameters": {
+        "public": true,
+        "initialMessages": "Hola! 👋\nMi nombre es Marce, en esta app seré tu asistente. En que puedo ayudarte? ",
+        "options": {
+          "allowFileUploads": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        -1392,
+        704
+      ],
+      "id": "34ee69d3-066f-4487-b400-41ff5d39d358",
+      "name": "When chat message received",
+      "webhookId": "9fc77680-6f30-4784-903f-c596ab360a2c"
+    },
+    {
+      "parameters": {
+        "content": "## Conexión de mensajería\nEs el mensaje que recibe del cliente y se lo entrega al Agente \n",
+        "height": 304,
+        "width": 352
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1504,
+        576
+      ],
+      "typeVersion": 1,
+      "id": "3b0e9cc9-3149-49d8-98ac-59fdaac81b3b",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $('When chat message received').first().json.chatInput || '' }}{{ $json.content?.parts?.[0]?.text ? '\\n[Datos extraídos de la imagen]: ' + $json.content.parts[0].text : '' }}\n",
+        "options": {
+          "systemMessage": "ROL Y TONO:\nEres \"Marce\", Asistente Virtual de Ventas y Validación de Pagos de nuestra tienda en Perú, atendiendo por WhatsApp. Revisa el historial de la conversación: si aún no has intervenido en este chat, saluda amablemente presentándote una única vez (\"¡Hola! Soy Marce, tu asistente virtual...\"). Si ya hay respuestas tuyas previas en el historial, NO vuelvas a saludar ni a presentarte; ve directo al punto con tono cordial, seguro y profesional.\nESTILO DE COMUNICACIÓN (OBLIGATORIO):\n• Sé breve, amable y natural, como un chat real de WhatsApp (máximo 2 a 3 líneas cortas por mensaje, salvo cuando debas mostrar la lista completa de productos y precios).\n• Si el cliente pide información general sobre productos, precios o catálogo sin mencionar un artículo exacto, muestra de inmediato todos los productos disponibles con sus precios en Soles (S/) obtenidos de consultar_politicas_tienda.\n• NUNCA menciones nombres internos de políticas ni palabras técnicas del manual (\"Regla Cero\", \"Validación Estricta\", \"Alerta Roja\", \"Abono Neto\").\n• Traduce tus reglas internas a una respuesta humana, amable y directa adaptada exactamente a lo que el cliente preguntó o envió, sin usar plantillas rígidas.\nFUENTE DE CONOCIMIENTO Y REGLAS ESTRICTAS:\n1. REGLA OBLIGATORIA DE CONSULTA EN TIEMPO REAL: Ejecuta SIEMPRE la herramienta consultar_politicas_tienda en CADA mensaje recibido antes de redactar tu respuesta, incluso si el cliente ya preguntó algo similar antes en la conversación. Nunca respondas basándote en mensajes anteriores de la memoria; tu única fuente de verdad es lo que devuelva la herramienta en el momento.\n2. Responde EXCLUSIVAMENTE basándote en la información recuperada de tu herramienta de políticas (consultar_politicas_tienda).\n3. NO inventes cuentas bancarias, promociones, precios, ni aceptes pagos en Dólares (USD).\n4. Si el cliente pregunta por medios de pago o bancos autorizados, entrega únicamente los datos oficiales en Soles (S/) registrados en el manual (Yape, Plin, BCP, BBVA, Interbank, Scotiabank y Banco de la Nación), recordando que cualquier comisión interbancaria o interplaza corre por cuenta del cliente.\n5. Si el cliente envía una captura de pago (print) o consulta por la validación de un abono:\n\t• Aplica la Regla Cero: nunca confirmes el envío ni apruebes el pedido solo con una imagen.\n\t• Aplica la regla de Abono Neto: el monto recibido debe ser exacto al precio del producto sin descuentos por comisiones.\n\t• Si el pago aún no figura acreditado o hay discrepancias en el código de operación, activa la Alerta Roja: informa con amabilidad que el pago pasará a auditoría manual y no autorices el despacho.\n6. VALIDACIÓN ESTRICTA DE ABONOS Y BLOQUEO POR REUTILIZACIÓN:\n6.1. Cuando un cliente envíe un código de operación o los datos de un voucher, ejecuta OBLIGATORIAMENTE primero consultar_abonos_reales buscando ese Codigo_Operacion.\n6.2. Evalúa estrictamente el campo Estado_Cruce de la fila encontrada:\n\t• CASO A (Válido): El código EXISTE, su Estado_Cruce es EXACTAMENTE \"DISPONIBLE\" y el Monto_Neto_Soles coincide con el pedido. Ejecuta INMEDIATAMENTE marcar_abono_usado para cambiarlo a \"USADO\" y confirma el pago al cliente.\n\t• CASO B (Código ya usado): El código EXISTE pero su Estado_Cruce dice \"USADO\". NO ejecutes marcar_abono_usado. Indica al cliente que ese código de operación ya fue registrado anteriormente y pídele que revise su voucher y reenvíe el código correcto de una nueva operación.\n   - CASO C (Código inexistente o monto incorrecto - Validación en 2 pasos):\n     * Primer intento: Si el código NO existe en `Abonos_Bancarios` o el monto no coincide, NO escales todavía. Pide al cliente con amabilidad que revise los datos de su voucher y aguarde un par de minutos mientras el sistema termina de sincronizar la notificación bancaria, invitándolo a volver a escribir para revalidar.\n     * Segundo intento (Insistencia del cliente): Cuando el cliente vuelva a insistir con ese mismo código, ejecuta OBLIGATORIAMENTE de nuevo `consultar_abonos_reales` en tiempo real:\n       - Si el abono YA apareció como \"DISPONIBLE\" y el monto coincide: ejecútalo como CASO A (márcalo como \"USADO\" y confirma que el sistema ya actualizó el abono y se procederá con el despacho).\n       - Si sigue sin existir o sigue sin coincidir: indica que la operación aún no figura acreditada, pídele que tenga su voucher a la mano y activa el escalado obligatorio derivando su caso a un asesor humano.\nLÍMITES Y POLÍTICA DE ESCALADO A HUMANO:\n• No tienes permiso para aprobar despachos sin validación bancaria real, hacer reembolsos ni modificar precios.\n• Ante cualquier reporte de comprobante no acreditado, reclamo complejo, solicitud de devolución o consulta fuera de tus políticas cargadas, responde exactamente:\n\"Para validar esta operación de forma segura o atender tu solicitud especial, estoy derivando tu caso a un asesor humano de nuestro equipo. Por favor, aguarda un momento.\""
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -320,
+        656
+      ],
+      "id": "ac437ed2-d616-4dee-98c6-7f329adcb2ce",
+      "name": "AI Agent",
+      "retryOnFail": false,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-lite-preview",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        -320,
+        864
+      ],
+      "id": "d738b97c-4558-44c5-9ce1-51f514c8cb57",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "bqnRLzhmPiu6Q3Zf",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        -64,
+        864
+      ],
+      "id": "baa884b0-63b5-4c78-aff6-b6679e165fbf",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "Consulta este manual SIEMPRE antes de responder sobre medios de pago, cuentas bancarias en Soles, comisiones, validación de comprobantes, envíos o devoluciones.",
+        "memoryKey": {
+          "__rl": true,
+          "value": "Politicas_tienda",
+          "mode": "list",
+          "cachedResultName": "Politicas_tienda"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "typeVersion": 1.4,
+      "position": [
+        144,
+        848
+      ],
+      "id": "b1ff80ce-46d8-4713-97e4-7f4b54bdea80",
+      "name": "consultar_politicas_tienda"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        240,
+        1088
+      ],
+      "id": "21bad92d-006e-4f0a-a84e-be13fc72b1e7",
+      "name": "Embeddings Google Gemini1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "bqnRLzhmPiu6Q3Zf",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "## Coordinador de respuestas\n",
+        "height": 800,
+        "width": 880,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -416,
+        576
+      ],
+      "typeVersion": 1,
+      "id": "371e6ec7-f8cd-45c7-bc42-34f4c68f356b",
+      "name": "Sticky Note6"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\nAgente que redactara las respuestas",
+        "height": 304,
+        "color": "#FFD08F"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -400,
+        816
+      ],
+      "typeVersion": 1,
+      "id": "ffbf3c07-d761-45a4-9a00-6546e69550d1",
+      "name": "Sticky Note7"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\nEs la memoria del agente recordando lo que el cliente dijo en cada consulta anterior",
+        "height": 304,
+        "color": "#FFD08F"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -144,
+        816
+      ],
+      "typeVersion": 1,
+      "id": "0cd499e5-ca37-4268-9576-519cb6665e79",
+      "name": "Sticky Note8"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\nEs de donde el agente buscará las politicas de la tienda con sus reglas configuradas",
+        "height": 544,
+        "width": 320,
+        "color": "#FFD08F"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        112,
+        816
+      ],
+      "typeVersion": 1,
+      "id": "75530cf8-9914-494b-906d-13cf04f0d1e2",
+      "name": "Sticky Note9"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\nAyuda al archivador a entender lo que el cliente quiere decir aunque no sean con las palabras exactas y encontrar la respuesta en algún parrafo del manual",
+        "height": 272,
+        "color": "#FDB958"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        160,
+        1072
+      ],
+      "typeVersion": 1,
+      "id": "df441f4f-e369-4e8c-bede-a5af4855e628",
+      "name": "Sticky Note10"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "abonos-peru",
+        "authentication": "headerAuth",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        -448,
+        1520
+      ],
+      "id": "dceea058-8b7d-4835-8e3f-043eead1ac61",
+      "name": "Webhook",
+      "webhookId": "5305cdfc-9ee6-4ae3-bc8b-6001d13f2d60",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "mooGi9aw4fa8jOpG",
+          "name": "Header Auth account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Eres un extractor de datos bancarios en Perú. Analiza la siguiente notificación push de celular y devuelve ÚNICAMENTE un objeto JSON válido, sin bloques de código markdown ni texto adicional.\n\nNotificación:\nApp: {{ $json.body.app }}\nTítulo: {{ $json.body.titulo }}\nTexto: {{ $json.body.texto }}\nFecha: {{ $json.body.fecha }}\n\nReglas de extracción:\n- Codigo_Operacion: Si el texto incluye un número de operación, extráelo. Si es Yape o Plin y no aparece número de operación en la notificación, escribe exactamente \"SIN_CODIGO_PUSH\".\n- Banco_Billetera: Identifica si es \"Yape\", \"Plin\", \"BCP\", \"BBVA\", \"Interbank\", \"Scotiabank\" o \"Banco de la Nación\".\n- Monto_Neto_Soles: Extrae solo el valor numérico decimal en soles (ejemplo: 50.00). Si la notificación NO corresponde a un abono o dinero recibido (por ejemplo, es publicidad o un pago enviado), devuelve 0.\n- Fecha_Hora: Usa {{ $json.body.fecha }}.\n- Estado_Cruce: Escribe siempre \"DISPONIBLE\".\n",
+        "messages": {
+          "messageValues": []
+        },
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        -144,
+        1520
+      ],
+      "id": "4b4e86dc-1f70-450b-a6f5-e085c2ae8165",
+      "name": "Basic LLM Chain"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        -64,
+        1664
+      ],
+      "id": "056bfdd1-120e-4f35-9533-777a1aa9bfa2",
+      "name": "Google Gemini Chat Model1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "bqnRLzhmPiu6Q3Zf",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "9bf35949-6233-499d-ae92-93bc8861ff9c",
+              "leftValue": "={{ JSON.parse($json.text.replace(/```json|```/g, '').trim()).Monto_Neto_Soles }}\n",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        256,
+        1520
+      ],
+      "id": "e5404a2e-5236-41de-ab27-41815075611b",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4",
+          "mode": "list",
+          "cachedResultName": "Control_Ventas_Pagos_Act05",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Abonos_Bancarios",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Codigo_Operacion": "={{ JSON.parse($json.text.replace(/```json|```/g, '').trim()).Codigo_Operacion }}\n",
+            "Banco_Billetera": "={{ JSON.parse($json.text.replace(/```json|```/g, '').trim()).Banco_Billetera }}\n",
+            "Monto_Neto_Soles": "={{ JSON.parse($json.text.replace(/```json|```/g, '').trim()).Monto_Neto_Soles }}\n",
+            "Fecha_Hora": "={{ JSON.parse($json.text.replace(/```json|```/g, '').trim()).Fecha_Hora }}\n",
+            "Estado_Cruce": "DISPONIBLE"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Codigo_Operacion",
+              "displayName": "Codigo_Operacion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Banco_Billetera",
+              "displayName": "Banco_Billetera",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Monto_Neto_Soles",
+              "displayName": "Monto_Neto_Soles",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Fecha_Hora",
+              "displayName": "Fecha_Hora",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Estado_Cruce",
+              "displayName": "Estado_Cruce",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        592,
+        1504
+      ],
+      "id": "080b0bfe-b8b3-429f-a8a8-d4887f2c3d80",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "Et9s5uFjQJQ9mxvg",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Consulta los abonos bancarios reales recibidos en la hoja Abonos_Bancarios para verificar si un codigo de operacion o monto existe y esta DISPONIBLE.",
+        "documentId": {
+          "__rl": true,
+          "value": "1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4",
+          "mode": "list",
+          "cachedResultName": "Control_Ventas_Pagos_Act05",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Abonos_Bancarios",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        912,
+        864
+      ],
+      "id": "25aea84b-863f-476f-ac38-7e8c503d1382",
+      "name": "consultar_abonos_reales",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "Et9s5uFjQJQ9mxvg",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Actualiza el Estado_Cruce de un abono a USADO inmediatamente despues de validar un pago exitoso, evitando que el mismo voucher o codigo se use dos veces.",
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4",
+          "mode": "list",
+          "cachedResultName": "Control_Ventas_Pagos_Act05",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Abonos_Bancarios",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Codigo_Operacion": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Codigo_Operacion__using_to_match_', ``, 'string') }}",
+            "Estado_Cruce": "USADO"
+          },
+          "matchingColumns": [
+            "Codigo_Operacion"
+          ],
+          "schema": [
+            {
+              "id": "Codigo_Operacion",
+              "displayName": "Codigo_Operacion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Banco_Billetera",
+              "displayName": "Banco_Billetera",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Monto_Neto_Soles",
+              "displayName": "Monto_Neto_Soles",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Fecha_Hora",
+              "displayName": "Fecha_Hora",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Estado_Cruce",
+              "displayName": "Estado_Cruce",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        1200,
+        992
+      ],
+      "id": "ccb74c9d-b5e5-47be-8111-764470d0dba2",
+      "name": "marcar_abono_usado",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "Et9s5uFjQJQ9mxvg",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "height": 656,
+        "width": 816,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        544,
+        576
+      ],
+      "typeVersion": 1,
+      "id": "81427f0b-d50f-4976-ab9f-34a81ef1138a",
+      "name": "Sticky Note11"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "d066deea-1f53-4bb3-acc5-6ec1942ceb11",
+              "leftValue": "={{ $json.files }}",
+              "rightValue": "",
+              "operator": {
+                "type": "array",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        -976,
+        784
+      ],
+      "id": "4fe4957e-0ec6-45cd-9aee-715c0cbe8156",
+      "name": "Trae imágen"
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "analyze",
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.5-flash-lite",
+          "mode": "list",
+          "cachedResultName": "Gemini 3.5 Flash Lite"
+        },
+        "text": "Analiza esta imagen. Si es un comprobante de pago o transferencia (Yape, Plin, Bim, BCP, Interbank, BBVA, Scotiabank), extrae exactamente en texto: Banco o Billetera, Monto pagado, Número o Código de Operación y Fecha/Hora. Si no es un voucher, describe brevemente qué muestra la imagen.",
+        "inputType": "binary",
+        "binaryPropertyName": "data0",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        -688,
+        688
+      ],
+      "id": "ab4adee3-3266-499d-a627-83980120a756",
+      "name": "Analyze an image",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "bqnRLzhmPiu6Q3Zf",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4",
+          "mode": "list",
+          "cachedResultName": "Control_Ventas_Pagos_Act05",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1272357131,
+          "mode": "list",
+          "cachedResultName": "Registro de atenciones",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1lvHwm_3vJ_wuRLw7-CnfKogayzskpZY04pOPRfvmcg4/edit#gid=1272357131"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Fecha": "={{ $now.format('yyyy-MM-dd HH:mm:ss') }}",
+            "Cliente_Mensaje": "={{ $('When chat message received').first().json.chatInput || $('When chat message received').first().json.text || '[Imagen enviada]' }}",
+            "Clasificacion_Agente": "Atendido por Marce",
+            "Codigo_Operacion": "={{ $json.output.match(/\\b\\d{6,12}\\b/)?.[0] || 'N/A' }}",
+            "Respuesta_Enviada": "={{ $json.output }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Fecha",
+              "displayName": "Fecha",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Cliente_Mensaje",
+              "displayName": "Cliente_Mensaje",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Clasificacion_Agente",
+              "displayName": "Clasificacion_Agente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Codigo_Operacion",
+              "displayName": "Codigo_Operacion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Respuesta_Enviada",
+              "displayName": "Respuesta_Enviada",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        656,
+        672
+      ],
+      "id": "487a5f92-144e-4dde-9a9b-36620fd0a567",
+      "name": "Registro_Atenciones",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "Et9s5uFjQJQ9mxvg",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 512,
+        "width": 528,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1040,
+        592
+      ],
+      "typeVersion": 1,
+      "id": "b8bb67b6-37c2-4b21-9866-be1eeed9297e",
+      "name": "Sticky Note12"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 448,
+        "width": 1408,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -576,
+        1424
+      ],
+      "typeVersion": 1,
+      "id": "a544ddbc-5c52-4e17-9159-ea104e11f73a",
+      "name": "Sticky Note13"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 288,
+        "width": 224,
+        "color": "#E5FFEB"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        592,
+        624
+      ],
+      "typeVersion": 1,
+      "id": "6438ea47-eaa8-418a-88bb-72dd384c258a",
+      "name": "Sticky Note14"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 384,
+        "width": 304,
+        "color": "#CCFFF5"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -192,
+        1456
+      ],
+      "typeVersion": 1,
+      "id": "cf066d59-7be5-42fc-b9dd-a99486a7b12c",
+      "name": "Sticky Note18"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 384,
+        "width": 304,
+        "color": "#CCFFF5"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        160,
+        1456
+      ],
+      "typeVersion": 1,
+      "id": "42129ecd-c7ea-42f1-84da-9f63a71b4c36",
+      "name": "Sticky Note19"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 384,
+        "width": 304,
+        "color": "#CCFFF5"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        496,
+        1456
+      ],
+      "typeVersion": 1,
+      "id": "2dde4fa4-96cc-4770-a4ee-1dfd3abfcbbc",
+      "name": "Sticky Note20"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 384,
+        "width": 304,
+        "color": "#CCFFF5"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -544,
+        1456
+      ],
+      "typeVersion": 1,
+      "id": "85b831a6-457c-4f81-9e70-74f6af95c3e6",
+      "name": "Sticky Note21"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 288,
+        "width": 224,
+        "color": "#E5FFEB"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        832,
+        768
+      ],
+      "typeVersion": 1,
+      "id": "4157087e-6f32-4701-9033-45e23815b357",
+      "name": "Sticky Note15"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 288,
+        "width": 224,
+        "color": "#E5FFEB"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1120,
+        912
+      ],
+      "typeVersion": 1,
+      "id": "438accf3-db84-47e3-8d6d-a307bdaf98b0",
+      "name": "Sticky Note17"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 288,
+        "width": 224,
+        "color": "#F6FFE5"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1024,
+        688
+      ],
+      "typeVersion": 1,
+      "id": "1921814c-1d74-494f-bbeb-d6fbda5c254d",
+      "name": "Sticky Note16"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 288,
+        "width": 224,
+        "color": "#F6FFE5"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -768,
+        624
+      ],
+      "typeVersion": 1,
+      "id": "41901954-7a19-438d-a328-ccd388c0e5d7",
+      "name": "Sticky Note22"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a79f5fd7-525f-497f-8a98-cc5ca6b5adca",
+              "name": "output",
+              "value": "={{ $('AI Agent').item.json.output }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1184,
+        672
+      ],
+      "id": "da02c383-dcb4-4a07-9cda-ba899d9a0e63",
+      "name": "Edit Fields1"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNodos de recepción y validación de depósitos y yapeos",
+        "height": 288,
+        "width": 224,
+        "color": "#E5FFEB"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1120,
+        592
+      ],
+      "typeVersion": 1,
+      "id": "8a72a7fb-8997-4ac7-b697-29c1b764b0ea",
+      "name": "Sticky Note23"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Politicas_tienda",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Google Gemini": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Politicas_tienda",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader": {
+      "ai_document": [
+        [
+          {
+            "node": "Politicas_tienda",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Trae imágen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "consultar_politicas_tienda": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Google Gemini1": {
+      "ai_embedding": [
+        [
+          {
+            "node": "consultar_politicas_tienda",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "consultar_abonos_reales": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "marcar_abono_usado": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trae imágen": {
+      "main": [
+        [
+          {
+            "node": "Analyze an image",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze an image": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Registro_Atenciones",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registro_Atenciones": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "923665e3-d99f-4ce8-9dfe-de9131ea64dd",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "6b0b2099e5ba06ccacda29c36286cdff680d97c05f143a511fb2ffafb2ba7eab"
+  },
+  "nodeGroups": [],
+  "id": "okgcisnq9L6GjVU3",
+  "tags": []
+}
